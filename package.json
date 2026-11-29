@@ -4,7 +4,7 @@
   "type": "module",
   "description": "SmartBerth — Algorithmic Train Berth Exchange & In-Transit Assistance Platform (Group 28)",
   "scripts": {
-    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "build": "npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client",
     "start": "node server/server.js",
     "start:server": "node server/server.js",
     "start:client": "npm run dev --prefix client"
