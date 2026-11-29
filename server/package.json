@@ -1,0 +1,21 @@
+{
+  "name": "smartberth-server",
+  "version": "1.0.0",
+  "description": "SmartBerth Backend API, Graph Matching Engine & WebSocket Gateway",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "qrcode": "^1.5.4",
+    "smartberth-project": "file:..",
+    "socket.io": "^4.8.1",
+    "uuid": "^11.0.5"
+  }
+}
